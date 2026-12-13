@@ -387,6 +387,12 @@ binds {
     
     // Wofi bind
     Mod+C hotkey-overlay-title="Open wofi" { spawn-sh "/home/herbert/wofi.sh"; }
+
+    // Carrossel de temas
+    Mod+G hotkey-overlay-title="Trocar tema" { spawn "/home/herbert/.local/bin/qs-bgselector"; }
+
+    // ProtonVPN: mostra a janela (menu da bandeja quebrado no Waybar 0.16)
+    Mod+Shift+O hotkey-overlay-title="Open ProtonVPN" { spawn "/home/herbert/.local/bin/protonvpn-show"; }
     
     // Opacity bind
     Mod+z { spawn-sh "/home/herbert/opacity-toggle.sh"; }

@@ -57,7 +57,6 @@
 
     "group/miku": {
         "orientation": "horizontal",
-        "on-click": "xdg-open 'https://www.youtube.com/@HatsuneMiku'",
         "modules": [
         "custom/mikumood",
         "custom/sep",

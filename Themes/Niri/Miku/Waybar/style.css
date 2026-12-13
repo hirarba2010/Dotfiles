@@ -122,7 +122,7 @@ window#waybar {
 }
 
 #custom-systemMonitor {
-    background-image: url("/home/herbert/Imagens/miku-monitor.png");
+    background-image: url("/home/herbert/.config/waybar/miku-monitor.png");
     background-repeat: no-repeat;
     background-position: center;
     background-size: contain;
@@ -135,7 +135,7 @@ window#waybar {
 }
 
 #custom-powerButton {
-    background-image: url("/home/herbert/Imagens/PBBlue.png");
+    background-image: url("/home/herbert/.config/waybar/PBBlue.png");
     background-repeat: no-repeat;
     background-position: center;
     background-size: contain;
@@ -165,7 +165,7 @@ window#waybar {
 }
 
 #custom-mikuicon {
-    background-image: url("/home/herbert/Imagens/miku-icon.png");
+    background-image: url("/home/herbert/.config/waybar/miku-icon.png");
     background-repeat: no-repeat;
     background-position: center;
     background-size: contain;

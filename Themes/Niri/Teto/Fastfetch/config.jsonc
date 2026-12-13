@@ -36,7 +36,7 @@
     ],
     "logo": {
         "type": "kitty",
-        "source": "/home/herbert/.config/fastfetch/teto-fast.png",
+        "source": "~/.config/fastfetch/teto-fast.png",
         "width": 24,
         "height": 12,
         "padding": {

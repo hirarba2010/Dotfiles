@@ -104,7 +104,7 @@
         "interval": 0.5,
         "format": "{}",
         "on-click": "playerctl play-pause",
-        "max-length": 55,
+        "max-length": 33,
         "tooltip": false
     },
 
